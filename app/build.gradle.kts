@@ -33,6 +33,8 @@ android {
 
 dependencies {
 
+    testImplementation("junit:junit:4.13.2")
+
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
